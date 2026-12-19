@@ -1,6 +1,6 @@
 <!-- Encabezado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Allen%20de%20Mora&fontSize=52&fontColor=f5f5f5&fontAlignY=38&desc=Desarrollador%20·%20Creador%20·%20Soñador&descAlignY=58&descSize=18&animation=fadeIn" alt="Encabezado" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Jonathan&fontSize=52&fontColor=f5f5f5&fontAlignY=38&desc=Desarrollador%20·%20Creador%20·%20Soñador&descAlignY=58&descSize=18&animation=fadeIn" alt="Encabezado" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 ### ✦ Sobre mí
 
 ```yaml
-nombre:      Allen de Mora
+nombre:      Jonathan
 ubicación:   México
 enfoque:     Proyectos que se ven bien y funcionan mejor
 aprendiendo: Algo nuevo cada día
